@@ -753,7 +753,35 @@ function renderParallelText() {
   const container = document.getElementById("parallel-container");
   container.className = `parallel-container mode-${readingMode}`;
 
-  if (readingMode === "stacked") {
+  if (readingMode === "ko-only") {
+    container.innerHTML = dayData.parallelText
+      .map(
+        (pair, idx) => `
+        <div class="ko-only-row">
+          <div class="ko-only-text">${escapeHtml(pair.ko)}</div>
+          <div class="ko-only-actions">
+            <button type="button" class="peek-en-btn" data-peek-idx="${idx}">👁️ 영어 정답 보기</button>
+            <button type="button" class="peek-en-btn" data-speak-line="${escapeHtml(pair.en)}">🔊 원어민 듣기</button>
+          </div>
+          <div class="ko-only-answer" id="ko-peek-${idx}" hidden>
+            ${buildHighlightedEnglishHtml(pair.en, dayData)}
+          </div>
+        </div>
+      `
+      )
+      .join("");
+
+    container.querySelectorAll("[data-peek-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = btn.dataset.peekIdx;
+        const ansEl = document.getElementById(`ko-peek-${idx}`);
+        if (!ansEl) return;
+        const willShow = ansEl.hidden;
+        ansEl.hidden = !willShow;
+        btn.textContent = willShow ? "🙈 영어 숨기기" : "👁️ 영어 정답 보기";
+      });
+    });
+  } else if (readingMode === "stacked") {
     const enBlock = dayData.parallelText
       .map(
         (pair) => `
