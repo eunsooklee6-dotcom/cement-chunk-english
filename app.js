@@ -684,11 +684,13 @@ function buildHighlightedEnglishHtml(sentence, dayData) {
   if (highlightEnabled) {
     const patterns = [];
 
-    // 청크 패턴 (긴 것 우선)
+    // 청크 패턴 (긴 것 우선, '~'가 포함된 패턴은 중간 어구까지 유연하게 하이라이트)
     dayData.chunks.forEach((ch) => {
-      // "end up" -> "ended up" 등 기본 변형도 부드럽게 매칭
+      // "end up" -> "ended up", "it takes ~ to" -> "it takes about twenty minutes to" 등 매칭
       const escaped = ch.en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      const flexible = escaped.replace(/^end up$/i, "end(?:ed|s|ing)? up");
+      const flexible = escaped
+        .replace(/^end up$/i, "end(?:ed|s|ing)? up")
+        .replace(/\s*~\s*/g, "\\s+[^.!?,]{1,30}?\\s+");
       patterns.push({ regex: new RegExp(`\\b${flexible}\\b`, "gi"), type: "chunk" });
     });
 
