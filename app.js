@@ -493,10 +493,6 @@ function renderQuizQuestion() {
   quizSession.answered = false;
   const progressPct = Math.round(((quizSession.index + 1) / dayData.quizzes.length) * 100);
   const fullSentence = q.sentence.replace("______", q.answer);
-  const sentenceHtml = escapeHtml(q.sentence).replace(
-    "______",
-    `<span class="quiz-blank" id="quiz-blank-slot">_____</span>`
-  );
 
   container.innerHTML = `
     <div class="quiz-top-bar">
@@ -507,9 +503,9 @@ function renderQuizQuestion() {
       <div class="timer-fill" style="width: ${progressPct}%"></div>
     </div>
     <p class="quiz-ko">${escapeHtml(q.ko)}</p>
-    <div class="quiz-sentence">
-      <span class="quiz-sentence-text">${sentenceHtml}</span>
-      <button type="button" class="mini-speak-btn" id="quiz-speak-btn" aria-label="퀴즈 문장 듣기" title="문장 듣기">🔊</button>
+    <div class="quiz-sentence quiz-sentence-hidden" id="quiz-sentence-box">
+      <span class="quiz-sentence-text" id="quiz-sentence-text">🔒 정답을 선택하면 영어 문장이 공개됩니다</span>
+      <button type="button" class="mini-speak-btn" id="quiz-speak-btn" aria-label="퀴즈 문장 듣기" title="음성으로 미리 듣기">🔊</button>
     </div>
     <div class="quiz-options" id="quiz-options">
       ${q.options
@@ -538,11 +534,17 @@ function handleQuizAnswer(selected) {
   const dayData = getDayData(state.currentDay);
   const q = dayData.quizzes[quizSession.index];
   const fullSentence = q.sentence.replace("______", q.answer);
+  const revealedHtml = escapeHtml(q.sentence).replace(
+    "______",
+    `<span class="quiz-blank">${escapeHtml(q.answer)}</span>`
+  );
   const isCorrect = selected === q.answer;
   if (isCorrect) quizSession.score += 1;
 
-  const blankEl = document.getElementById("quiz-blank-slot");
-  if (blankEl) blankEl.textContent = q.answer;
+  const sentenceBox = document.getElementById("quiz-sentence-box");
+  const sentenceText = document.getElementById("quiz-sentence-text");
+  if (sentenceBox) sentenceBox.classList.remove("quiz-sentence-hidden");
+  if (sentenceText) sentenceText.innerHTML = revealedHtml;
 
   document.querySelectorAll(".quiz-opt-btn").forEach((btn) => {
     btn.disabled = true;

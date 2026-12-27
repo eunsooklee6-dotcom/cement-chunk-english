@@ -677,6 +677,13 @@ button {
   flex: 1;
 }
 
+.quiz-sentence-hidden {
+  background: var(--surface-soft);
+  border-style: dashed;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
 .quiz-blank {
   display: inline-block;
   min-width: 78px;
