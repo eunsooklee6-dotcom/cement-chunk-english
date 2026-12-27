@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B2A4A" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="시멘트 영어" />
+  <title>시멘트 &amp; 청크 영어 — 28일 문장 조립 스튜디오</title>
+  <meta name="description" content="고빈도 기능어(시멘트)와 실전 청크(조립식 패널) 선학습 기반 모바일 퍼스트 영어 학습 웹 앱" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 상단 헤더 -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">DAY <span id="header-day-num">1</span></span>
+        <div class="brand-text">
+          <h1 class="brand-title">시멘트 &amp; 청크 영어</h1>
+          <p class="brand-sub" id="header-day-title">이유와 양보의 연결</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="pill-btn" id="open-wordbook-btn" aria-label="생존 단어장 열기">
+          <span>생존 단어장</span>
+          <span class="badge-count" id="header-wordbook-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 메인 콘텐츠 영역 -->
+  <main class="app-main" id="app-main">
+    <!-- ================= TAB 0: 홈 ================= -->
+    <section class="tab-panel active" id="tab-home" data-tab="home" aria-label="홈">
+      <!-- 전체 진행률 요약 카드 -->
+      <div class="card hero-card">
+        <div class="hero-top">
+          <div>
+            <span class="eyebrow">고빈도 기능어 + 실전 청크 선학습</span>
+            <h2 class="hero-heading">오늘도 10분, 문장을 조립해요</h2>
+          </div>
+          <div class="progress-ring-box">
+            <span class="progress-percent" id="overall-progress-pct">0%</span>
+            <span class="progress-label">전체 완료율</span>
+          </div>
+        </div>
+        <div class="progress-bar-track" aria-hidden="true">
+          <div class="progress-bar-fill" id="overall-progress-bar" style="width: 0%"></div>
+        </div>
+        <div class="hero-stats">
+          <span id="overall-completed-days">완료한 DAY: 0 / 28일</span>
+          <span id="current-day-progress-text">DAY 1 진행: 0 / 3단계</span>
+        </div>
+      </div>
+
+      <!-- 오늘의 시멘트 & 청크 요약 카드 -->
+      <div class="card" id="home-today-summary">
+        <div class="card-header-row">
+          <div>
+            <span class="section-tag">오늘의 학습 목표</span>
+            <h3 class="card-title" id="summary-day-heading">DAY 1 · 이유와 양보의 연결</h3>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="start-today-btn">
+            바로 학습하기 →
+          </button>
+        </div>
+
+        <div class="summary-block">
+          <h4 class="mini-label">🧱 오늘의 시멘트 (고빈도 기능어)</h4>
+          <div class="cement-list" id="home-cement-list"></div>
+        </div>
+
+        <div class="summary-block">
+          <h4 class="mini-label">🧩 오늘의 조립식 패널 (실전 청크)</h4>
+          <div class="chunk-preview-list" id="home-chunk-list"></div>
+        </div>
+
+        <div class="day-step-status" id="home-step-status"></div>
+      </div>
+
+      <!-- DAY 1 ~ DAY 28 커리큘럼 선택 -->
+      <div class="card">
+        <div class="card-header-row">
+          <div>
+            <span class="section-tag">28일 커리큘럼</span>
+            <h3 class="card-title">학습할 DAY 선택</h3>
+          </div>
+          <div class="week-filter" id="week-filter" role="tablist" aria-label="주차 필터">
+            <button type="button" class="chip active" data-week="all">전체</button>
+            <button type="button" class="chip" data-week="1">1주</button>
+            <button type="button" class="chip" data-week="2">2주</button>
+            <button type="button" class="chip" data-week="3">3주</button>
+            <button type="button" class="chip" data-week="4">4주</button>
+          </div>
+        </div>
+        <div class="day-grid" id="day-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 1: 기능어 퀴즈 & 쉐도잉 ================= -->
+    <section class="tab-panel" id="tab-quiz" data-tab="quiz" aria-label="기능어 퀴즈 및 쉐도잉">
+      <!-- 파트 A: 기능어 빈칸 퀴즈 -->
+      <div class="card">
+        <div class="card-header-row">
+          <div>
+            <span class="section-tag">STEP 1-A · 시멘트 익히기</span>
+            <h3 class="card-title">⚡ 기능어 빈칸 퀴즈</h3>
+          </div>
+          <span class="status-pill" id="quiz-status-pill">미완료</span>
+        </div>
+        <p class="helper-text">한국어 뜻을 보고 알맞은 시멘트(기능어)를 골라 보세요.</p>
+
+        <div id="quiz-container" class="quiz-box">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+
+      <!-- 파트 B: TTS 청크 쉐도잉 -->
+      <div class="card">
+        <div class="card-header-row wrap">
+          <div>
+            <span class="section-tag">STEP 1-B · 입에 붙이기</span>
+            <h3 class="card-title">🎧 실전 청크 쉐도잉 (3회)</h3>
+          </div>
+          <div class="tts-controls">
+            <span class="voice-badge">🎙️ AI 원어민 음성</span>
+            <div class="speed-toggle" role="group" aria-label="재생 속도">
+              <button type="button" class="speed-btn" data-speed="0.8">0.8x</button>
+              <button type="button" class="speed-btn active" data-speed="1.0">1.0x</button>
+            </div>
+          </div>
+        </div>
+        <p class="helper-text">원어민 음성을 듣고 따라 말한 뒤, <strong>[따라 말하기]</strong> 버튼을 눌러 3/3을 채워 보세요.</p>
+
+        <div class="shadowing-list" id="shadowing-list">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 2: 좌영우한 읽기 ================= -->
+    <section class="tab-panel" id="tab-reading" data-tab="reading" aria-label="좌영우한 읽기">
+      <div class="card">
+        <div class="card-header-row wrap">
+          <div>
+            <span class="section-tag">STEP 2 · 문맥 체화</span>
+            <h3 class="card-title">📖 좌영우한 읽기</h3>
+          </div>
+          <button type="button" class="btn btn-mint btn-sm" id="complete-reading-btn">
+            읽기 완료 체크
+          </button>
+        </div>
+
+        <!-- 읽기 컨트롤 바 -->
+        <div class="reading-controls">
+          <label class="toggle-control">
+            <input type="checkbox" id="highlight-toggle" checked />
+            <span class="toggle-slider"></span>
+            <span class="toggle-label">시멘트·청크 형광펜</span>
+          </label>
+
+          <div class="view-mode-group" role="group" aria-label="보기 방식">
+            <button type="button" class="mode-btn active" data-mode="interleaved" id="mode-interleaved-btn">교차 보기</button>
+            <button type="button" class="mode-btn" data-mode="stacked" id="mode-stacked-btn">상하 분리</button>
+            <button type="button" class="mode-btn" data-mode="en-only" id="mode-en-only-btn">영어만</button>
+          </div>
+        </div>
+
+        <div class="reading-legend">
+          <span class="legend-item"><mark class="hl-cement">기능어(시멘트)</mark></span>
+          <span class="legend-item"><mark class="hl-chunk">실전 청크</mark></span>
+          <span class="legend-tip">💡 모르는 영어 단어를 클릭하세요! <strong>3회 클릭</strong>하면 생존 단어장에 자동 저장됩니다.</span>
+        </div>
+
+        <!-- 병렬 지문 영역 -->
+        <div class="parallel-container mode-interleaved" id="parallel-container">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+
+      <!-- 생존 단어장 (3회 이상 클릭한 단어) -->
+      <div class="card" id="survival-wordbook-card">
+        <div class="card-header-row">
+          <div>
+            <span class="section-tag">나의 약점 단어 자동 수집</span>
+            <h3 class="card-title">🛟 생존 단어장 <span class="muted-count" id="wordbook-inline-count">(0개)</span></h3>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="copy-wordbook-btn">단어 복사</button>
+        </div>
+        <p class="helper-text">지문에서 <strong>3번 이상 클릭한 단어</strong>만 이곳에 모입니다. 단어를 눌러 발음을 들어보세요.</p>
+        <div id="wordbook-list" class="wordbook-list">
+          <!-- JS에서 렌더링 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TAB 3: 문장 조립 (3-3-4) ================= -->
+    <section class="tab-panel" id="tab-writing" data-tab="writing" aria-label="문장 조립">
+      <div class="card">
+        <div class="card-header-row wrap">
+          <div>
+            <span class="section-tag">STEP 3 · 출력 훈련 (3-3-4)</span>
+            <h3 class="card-title">✍️ 문장 조립 스튜디오</h3>
+          </div>
+          <div class="writing-counter-box">
+            <span class="status-pill" id="writing-count-pill">0 / 10문장 (최소 5문장)</span>
+          </div>
+        </div>
+
+        <p class="helper-text">
+          틀 바꾸기 3문장 + 뼈대 채우기 3문장 + 완전 자작 4문장. <strong>최소 5문장</strong> 작성 시 완료로 인정되며, 모든 내용은 자동 저장됩니다.
+        </p>
+
+        <!-- 오늘의 재료 빠른 참고 바 -->
+        <div class="materials-bar" id="writing-materials-bar"></div>
+
+        <!-- 1. 틀 바꾸기 (3문장) -->
+        <div class="writing-section">
+          <div class="writing-section-head">
+            <span class="step-badge">1단계 · 3문장</span>
+            <h4>틀 바꾸기 (단어만 바꿔 내 문장으로)</h4>
+          </div>
+          <div id="writing-swap-list" class="writing-list"></div>
+        </div>
+
+        <!-- 2. 뼈대 채우기 (3문장) -->
+        <div class="writing-section">
+          <div class="writing-section-head">
+            <span class="step-badge">2단계 · 3문장</span>
+            <h4>뼈대 채우기 (앞부분에 내 이야기를 이어 쓰기)</h4>
+          </div>
+          <div id="writing-fill-list" class="writing-list"></div>
+        </div>
+
+        <!-- 3. 완전 자작 (4문장) -->
+        <div class="writing-section">
+          <div class="writing-section-head">
+            <span class="step-badge">3단계 · 4문장</span>
+            <h4>완전 자작 (오늘의 시멘트·청크를 넣어 자유 작문)</h4>
+          </div>
+          <div id="writing-free-list" class="writing-list"></div>
+        </div>
+
+        <!-- 하단 액션 바 -->
+        <div class="writing-footer">
+          <span class="autosave-status" id="autosave-status">💾 브라우저에 자동 저장됩니다</span>
+          <div class="writing-actions">
+            <button type="button" class="btn btn-ghost btn-sm" id="clear-writing-btn">현재 DAY 초기화</button>
+            <button type="button" class="btn btn-primary" id="copy-all-writing-btn">📋 문장 전체 복사 (AI 교정용)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 생존 단어장 모달 (헤더 버튼 클릭 시) -->
+  <div class="modal-backdrop" id="wordbook-modal" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title">🛟 나의 생존 단어장</h3>
+        <button type="button" class="icon-close-btn" id="close-wordbook-modal" aria-label="닫기">✕</button>
+      </div>
+      <p class="helper-text">읽기 지문에서 3회 이상 클릭한 단어들입니다. 탭하면 영어 발음이 재생됩니다.</p>
+      <div id="modal-wordbook-list" class="wordbook-list"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="modal-copy-wordbook-btn">전체 복사</button>
+        <button type="button" class="btn btn-primary btn-sm" id="modal-close-confirm-btn">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 하단 4탭 네비게이션 -->
+  <nav class="bottom-nav" aria-label="주요 메뉴">
+    <button type="button" class="nav-item active" data-target="home">
+      <span class="nav-icon" aria-hidden="true">🏠</span>
+      <span class="nav-label">홈</span>
+    </button>
+    <button type="button" class="nav-item" data-target="quiz">
+      <span class="nav-icon" aria-hidden="true">⚡</span>
+      <span class="nav-label">1. 퀴즈·쉐도잉</span>
+    </button>
+    <button type="button" class="nav-item" data-target="reading">
+      <span class="nav-icon" aria-hidden="true">📖</span>
+      <span class="nav-label">2. 좌영우한</span>
+    </button>
+    <button type="button" class="nav-item" data-target="writing">
+      <span class="nav-icon" aria-hidden="true">✍️</span>
+      <span class="nav-label">3. 문장 조립</span>
+    </button>
+  </nav>
+
+  <script src="./data.js"></script>
+  <script src="./audio-manifest.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
