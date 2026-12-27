@@ -901,9 +901,9 @@ function copyWordbook() {
 // ==================== TAB 3: 문장 조립 (3-3-4) ====================
 function checkAlthoughButError(text) {
   if (!text) return false;
-  // 문장 단위로 분리해 같은 문장 안에 although(또는 though/even though)와 but이 동시에 있는지 검사
+  // 문장 단위로 분리해 같은 문장 안에 although / even though / though 와 but이 동시에 있는지 검사
   const sentences = text.split(/[.!?;\n]+/);
-  return sentences.some((s) => /\balthough\b/i.test(s) && /\bbut\b/i.test(s));
+  return sentences.some((s) => /\b(although|even\s+though|though)\b/i.test(s) && /\bbut\b/i.test(s));
 }
 
 function renderWritingTab() {
@@ -953,7 +953,11 @@ function renderWritingTab() {
     .map((prompt, idx) => renderWritingCard("fill", idx, idx + 4, `뼈대: ${prompt} ...`, w.fill[idx], `${prompt} `, "뼈대 넣기"))
     .join("");
 
-  // 3단계: 완전 자작 (4문장)
+  // 3단계: 완전 자작 (4문장) — DAY 16~21은 이중 접속사(although/even though + but) 체크 힌트 표시
+  const freeHint =
+    dayData.day >= 16 && dayData.day <= 21
+      ? "자유 작문 (⚠️ although / even though와 but 동시 사용 금지!)"
+      : "자유 작문 (오늘의 시멘트·청크 활용)";
   const freeEl = document.getElementById("writing-free-list");
   freeEl.innerHTML = [0, 1, 2, 3]
     .map((idx) =>
@@ -961,7 +965,7 @@ function renderWritingTab() {
         "free",
         idx,
         idx + 7,
-        `자유 작문 ${idx + 1} (오늘의 시멘트·청크 활용)`,
+        `${freeHint} #${idx + 1}`,
         w.free[idx],
         "",
         null
@@ -1029,7 +1033,7 @@ function renderWritingCard(group, idx, displayNum, label, value, starterText, st
         placeholder="여기에 영어 문장을 직접 조립해 보세요..."
       >${escapeHtml(value || "")}</textarea>
       <div class="grammar-warning" id="warn-${group}-${idx}" ${hasErr ? "" : "hidden"}>
-        ⚠️ 'although'와 'but'은 한 문장에 함께 쓸 수 없어요! 둘 중 하나만 사용해 보세요.
+        ⚠️ 'although / even though'와 'but'은 한 문장에 함께 쓸 수 없어요! 둘 중 하나만 사용해 보세요.
       </div>
     </div>
   `;

@@ -1294,6 +1294,565 @@ const curriculumData = [
         "Whether or not it is easy, that's what I"
       ]
     }
+  },
+  {
+    day: 15,
+    week: 3,
+    title: "이유와 결과의 방향 — because / that's why",
+    subtitle: "원인(because)과 결과(so / that's why)를 헷갈리지 않고 연결하기",
+    cementWords: ["because", "so"],
+    cementDetails: [
+      { word: "because", role: "원인 (~때문에)", tip: "뒤에 '이유(원인)'가 옵니다. (결과 + because + 원인)" },
+      { word: "so", role: "결과 (그래서)", tip: "뒤에 '결과'가 옵니다. because와 so는 한 문장에 함께 쓰지 마세요!" }
+    ],
+    chunks: [
+      {
+        en: "that's why",
+        ko: "그래서 ~한 거야 (뒤에 결과)",
+        example: "I missed the early bus, and that's why I arrived ten minutes late."
+      },
+      {
+        en: "because of",
+        ko: "~ 때문에 (뒤에 명사)",
+        example: "We changed our picnic plan because of the sudden wind."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "어젯밤에 잠을 잘 못 잤어. 그래서 오늘 커피를 두 잔 마셨어.",
+        sentence: "I didn't sleep well last night. ______ I drank two cups of coffee today.",
+        answer: "That's why",
+        options: ["Because", "That's why", "Although", "Unless"],
+        tip: "that's why 뒤에는 '결과', that's because 뒤에는 '원인'이 옵니다!"
+      },
+      {
+        ko: "약속 장소가 집에서 가까웠기 때문에 걸어갔다.",
+        sentence: "I walked to the meeting spot ______ it was close to my home.",
+        answer: "because",
+        options: ["so", "because", "although", "unless"],
+        tip: "because와 so는 한 문장에 같이 쓰지 마세요! 원인 앞에는 because만 씁니다."
+      },
+      {
+        ko: "갑자기 비가 쏟아져서 우리는 실내 카페로 자리를 옮겼다.",
+        sentence: "It started pouring suddenly, ______ we moved to an indoor cafe.",
+        answer: "so",
+        options: ["because", "unless", "so", "even though"],
+        tip: "앞이 원인, 뒤가 결과일 때는 쉼표 + so로 깔끔하게 연결합니다."
+      }
+    ],
+    parallelText: [
+      {
+        en: "I promised to meet my friend Mina at six o'clock near the park.",
+        ko: "나는 공원 근처에서 6시에 친구 미나를 만나기로 약속했다."
+      },
+      {
+        en: "The road was crowded because of the evening rush hour, so my bus moved very slowly.",
+        ko: "퇴근 시간대라 도로가 막혀서 내 버스가 아주 느리게 움직였다."
+      },
+      {
+        en: "I texted her right away because I didn't want her to wait outside in the cold.",
+        ko: "그녀가 추운 밖에서 기다리게 하고 싶지 않아서 바로 문자를 보냈다."
+      },
+      {
+        en: "She said she was already inside a warm bookstore, and that's why she wasn't cold at all.",
+        ko: "그녀는 이미 따뜻한 서점 안에 들어가 있었고, 그래서 전혀 춥지 않다고 말했다."
+      },
+      {
+        en: "I apologized when I arrived, so she laughed and said that's why friends always forgive each other.",
+        ko: "도착해서 사과하자 그녀는 웃으며 그래서 친구끼리는 늘 서로 이해하는 거라고 말했다."
+      }
+    ],
+    writing: {
+      swap: [
+        "I brought my jacket because the evening air gets chilly.",
+        "The cafe was too noisy, so we moved to a quieter corner.",
+        "I forgot to set my alarm, and that's why I woke up late."
+      ],
+      fill: [
+        "I felt really happy today because",
+        "It was a long day, so",
+        "I love this neighborhood, and that's why"
+      ]
+    }
+  },
+  {
+    day: 16,
+    week: 3,
+    title: "반전의 시멘트 — although / even though",
+    subtitle: "although와 but을 절대 같이 쓰지 않는 깔끔한 양보 복문",
+    cementWords: ["although", "even though"],
+    cementDetails: [
+      { word: "although", role: "양보 (~에도 불구하고)", tip: "⚠️ 한국인 단골 함정! although와 but은 한 문장에 절대 함께 쓰지 마세요." },
+      { word: "even though", role: "강한 양보 (비록 ~일지라도)", tip: "although보다 대조와 놀라움의 느낌을 한층 더 강조해 줍니다." }
+    ],
+    chunks: [
+      {
+        en: "even though",
+        ko: "비록 ~일지라도",
+        example: "Even though it was drizzling, I still went out for a walk."
+      },
+      {
+        en: "still managed to",
+        ko: "그럼에도 결국 ~해냈다",
+        example: "Although I had a busy week, I still managed to read every night."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "비가 조금 내렸지만 나는 우산을 쓰고 산책을 나갔다.",
+        sentence: "______ it was raining a little, I went out for a walk with an umbrella.",
+        answer: "Although",
+        options: ["Although", "Because", "So", "Unless"],
+        tip: "⚠️ although와 but은 한 문장에 동시 사용 금지! (Although it rained, but I went X)"
+      },
+      {
+        ko: "비록 아주 피곤했지만 그 친구의 전화를 기쁘게 받았다.",
+        sentence: "______ I was very tired, I gladly answered my friend's call.",
+        answer: "Even though",
+        options: ["Because", "So", "Even though", "As long as"],
+        tip: "even though 역시 but과 함께 쓰면 틀립니다! 쉼표(,)만으로 자연스럽게 이어 주세요."
+      },
+      {
+        ko: "가격이 조금 비쌌지만 품질이 좋아서 오래 쓸 수 있다.",
+        sentence: "______ the coat was a bit expensive, the quality is great.",
+        answer: "Although",
+        options: ["Unless", "So", "Because", "Although"],
+        tip: "앞뒤가 반대되는 내용일 때 although나 even though를 쓰고 but은 빼세요!"
+      }
+    ],
+    parallelText: [
+      {
+        en: "Although gray clouds covered the sky all afternoon, I still wanted some fresh air.",
+        ko: "오후 내내 회색 구름이 하늘을 덮고 있었지만, 나는 여전히 신선한 공기를 쐬고 싶었다."
+      },
+      {
+        en: "Even though light rain began to fall, I opened my clear umbrella and walked along the river.",
+        ko: "비록 가랑비가 내리기 시작했지만, 투명 우산을 펼치고 강변을 따라 걸었다."
+      },
+      {
+        en: "Although the wind was cool, the sound of raindrops made my mind feel peaceful.",
+        ko: "바람은 서늘했지만 빗방울 소리가 내 마음을 평온하게 만들어 주었다."
+      },
+      {
+        en: "Even though my sneakers got a little damp, I still managed to walk thirty full minutes.",
+        ko: "비록 운동화가 조금 젖었지만, 그럼에도 30분을 꽉 채워 걸어냈다."
+      },
+      {
+        en: "When I got back home, a hot cup of tea tasted sweeter than ever.",
+        ko: "집에 돌아왔을 때 마신 따뜻한 차 한 잔은 그 어느 때보다 달콤했다."
+      }
+    ],
+    writing: {
+      swap: [
+        "Although the movie was long, I enjoyed every minute of it.",
+        "Even though I woke up early, I still felt full of energy.",
+        "Although the trail was steep, we still managed to reach the top."
+      ],
+      fill: [
+        "Although it was a busy day,",
+        "Even though I was a little nervous,",
+        "Even though the weather wasn't perfect, I still managed to"
+      ]
+    }
+  },
+  {
+    day: 17,
+    week: 3,
+    title: "단호한 조건 — unless",
+    subtitle: "'~하지 않으면'을 한 단어로 깔끔하게 줄여 말하는 시멘트",
+    cementWords: ["unless"],
+    cementDetails: [
+      { word: "unless", role: "부정 조건 (~하지 않으면)", tip: "unless 안에 이미 not이 들어있으므로 뒤에 don't/won't를 중복해서 쓰지 마세요!" }
+    ],
+    chunks: [
+      {
+        en: "unless you",
+        ko: "네가 ~하지 않으면",
+        example: "You will miss the last train unless you leave right now."
+      },
+      {
+        en: "make sure to",
+        ko: "반드시 ~하도록 해",
+        example: "Make sure to book a seat early unless you want to stand."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "지금 바로 출발하지 않으면 7시 기차를 놓칠 거야.",
+        sentence: "We will miss the seven o'clock train ______ we leave right now.",
+        answer: "unless",
+        options: ["although", "because", "unless", "so"],
+        tip: "⚠️ unless 뒤에 don't를 또 쓰지 마세요! 'unless we don't leave'(X) → 'unless we leave'(O)."
+      },
+      {
+        ko: "미리 예약하지 않으면 금요일 저녁에는 자리가 없어요.",
+        sentence: "______ you reserve in advance, there are no tables on Friday night.",
+        answer: "Unless",
+        options: ["Unless", "Although", "Because", "Even though"],
+        tip: "Unless = if ~ not! 경고나 꼭 지켜야 할 조건을 말할 때 훨씬 간결합니다."
+      },
+      {
+        ko: "비가 쏟아지지 않는 한 우리는 토요일에 소풍을 갈 거야.",
+        sentence: "We will go on a picnic on Saturday ______ it rains heavily.",
+        answer: "unless",
+        options: ["so", "because", "unless", "although"],
+        tip: "미래의 조건이라도 unless 뒤에는 현재시제(rains)를 씁니다! (unless it will rain X)"
+      }
+    ],
+    parallelText: [
+      {
+        en: "My sister and I planned to take the morning train to Busan this weekend.",
+        ko: "동생과 나는 이번 주말에 부산행 아침 기차를 타기로 계획했다."
+      },
+      {
+        en: "She warned me that tickets sell out fast unless you book them a few days early.",
+        ko: "그녀는 며칠 일찍 예매하지 않으면 표가 금방 매진된다고 알려 주었다."
+      },
+      {
+        en: "Unless we set two alarms, I might oversleep and rush to the station.",
+        ko: "알람을 두 개 맞춰 두지 않으면, 내가 늦잠을 자서 역으로 허둥지둥 뛰어갈지도 모른다."
+      },
+      {
+        en: "Make sure to pack a light sweater unless you want to feel cold on the train.",
+        ko: "기차 안에서 춥고 싶지 않다면 가벼운 스웨터를 꼭 챙기도록 해."
+      },
+      {
+        en: "Unless something unexpected happens, we will be eating hot soup by the beach by noon.",
+        ko: "예상치 못한 일이 생기지 않는 한, 우리는 정오쯤 바닷가에서 따뜻한 국밥을 먹고 있을 것이다."
+      }
+    ],
+    writing: {
+      swap: [
+        "I won't buy the jacket unless it fits comfortably.",
+        "Unless you write it down, it is easy to forget.",
+        "Make sure to charge your phone unless you have a power bank."
+      ],
+      fill: [
+        "I usually stay home on Sundays unless",
+        "You might miss the chance unless you",
+        "Unless it rains tomorrow,"
+      ]
+    }
+  },
+  {
+    day: 18,
+    week: 3,
+    title: "조건부 허용 — as long as",
+    subtitle: "'~하기만 하면 괜찮아'라고 부드럽게 조건을 거는 시멘트",
+    cementWords: ["as long as", "so"],
+    cementDetails: [
+      { word: "as long as", role: "충분 조건 (~하기만 하면)", tip: "상대방의 부탁을 흔쾌히 수락하면서 핵심 조건 하나를 붙일 때 최고입니다." },
+      { word: "so", role: "결과 연결 (그래서)", tip: "앞의 조건이나 이유를 받아 결론을 자연스럽게 마무리합니다." }
+    ],
+    chunks: [
+      {
+        en: "as long as",
+        ko: "~하기만 하면",
+        example: "You can borrow my umbrella as long as you bring it back tomorrow."
+      },
+      {
+        en: "feel free to",
+        ko: "편하게 ~해도 돼",
+        example: "Feel free to stay as long as you need to finish your work."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "내일 아침까지만 돌려주면 내 책을 빌려 가도 돼.",
+        sentence: "You can borrow my book ______ you return it by tomorrow morning.",
+        answer: "as long as",
+        options: ["unless", "although", "as long as", "because"],
+        tip: "'~하기만 하면(조건부 허용)' = as long as! 뒤에 미래시제 will 대신 현재시제를 씁니다."
+      },
+      {
+        ko: "우리가 함께하기만 하면 어디서 저녁을 먹든 상관없어.",
+        sentence: "I don't mind where we eat dinner ______ we are together.",
+        answer: "as long as",
+        options: ["as long as", "unless", "even though", "so"],
+        tip: "as long as + 주어 + 동사 = 상대방을 배려하는 따뜻한 조건 표현입니다."
+      },
+      {
+        ko: "매일 10분씩만 꾸준히 하면 영어는 분명히 늘어.",
+        sentence: "Your English will definitely improve ______ you practice ten minutes a day.",
+        answer: "as long as",
+        options: ["although", "unless", "as long as", "that's why"],
+        tip: "unless(~하지 않으면)와 as long as(~하기만 하면)의 반대 방향을 꼭 구분하세요!"
+      }
+    ],
+    parallelText: [
+      {
+        en: "My friend asked if he could come over to study at my apartment this Saturday.",
+        ko: "친구가 이번 토요일에 내 집에 와서 같이 공부해도 되는지 물었다."
+      },
+      {
+        en: "I told him, 'Feel free to come by as long as you don't mind my noisy cat.'",
+        ko: "나는 '내 시끄러운 고양이만 신경 쓰지 않는다면 편하게 와도 돼'라고 말했다."
+      },
+      {
+        en: "He laughed and said he loves cats, so he would bring fresh pastries for both of us.",
+        ko: "그는 웃으며 고양이를 좋아한다고 했고, 그래서 우리 둘을 위해 갓 구운 빵을 사 오겠다고 했다."
+      },
+      {
+        en: "As long as we stay focused for two hours first, we can order pizza and watch a movie later.",
+        ko: "먼저 두 시간만 집중하기만 하면, 나중에 피자를 시켜 먹고 영화를 볼 수 있다."
+      },
+      {
+        en: "Studying feels much lighter as long as you share the time with a good friend.",
+        ko: "좋은 친구와 시간을 함께하기만 하면 공부도 훨씬 가볍게 느껴진다."
+      }
+    ],
+    writing: {
+      swap: [
+        "We can sit outside as long as the wind isn't too strong.",
+        "Feel free to call me as long as it's before ten o'clock.",
+        "I enjoy cooking as long as someone else does the dishes."
+      ],
+      fill: [
+        "I don't mind waiting as long as",
+        "You can do anything well as long as you",
+        "Feel free to join us as long as"
+      ]
+    }
+  },
+  {
+    day: 19,
+    week: 3,
+    title: "반전과 깨달음 — only to realize / it turns out that",
+    subtitle: "예상 밖의 상황과 뒤늦은 깨달음을 생생하게 전하는 청크",
+    cementWords: ["because", "although"],
+    cementDetails: [
+      { word: "because", role: "배경 이유 (~때문에)", tip: "반전 사건이 일어나기 전, 내가 왜 그렇게 행동했는지 설명해 줍니다." },
+      { word: "although", role: "양보 (~했지만)", tip: "although 뒤에는 절대 but을 붙이지 않고 쉼표로만 연결합니다!" }
+    ],
+    chunks: [
+      {
+        en: "only to realize",
+        ko: "결국 ~라는 걸 깨닫고 (예상 밖의 반전)",
+        example: "I opened my bag at the counter only to realize my wallet was gone."
+      },
+      {
+        en: "it turns out that",
+        ko: "알고 보니 ~였다",
+        example: "It turns out that I had simply left it in my coat pocket."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "카페까지 뛰어갔다가 결국 월요일 휴무라는 걸 깨달았다.",
+        sentence: "I ran all the way to the cafe ______ it was closed on Mondays.",
+        answer: "only to realize",
+        options: ["only to realize", "as long as", "unless", "even though"],
+        tip: "only to realize = '열심히 ~했지만 결국 ...라는 걸 깨닫고 말았다'라는 반전 청크입니다!"
+      },
+      {
+        ko: "지갑을 잃어버린 줄 알았는데 알고 보니 가방 안쪽 주머니에 있었다.",
+        sentence: "I thought I lost my wallet, but ______ it was inside my bag pocket.",
+        answer: "it turns out that",
+        options: ["unless", "it turns out that", "as long as", "only to realize"],
+        tip: "it turns out that + 주어 + 동사 = '알고 보니 ~였다'로 이야기의 반전을 풀 때 최고입니다."
+      },
+      {
+        ko: "처음엔 당황했지만 직원분이 친절하게 도와주셨다.",
+        sentence: "______ I panicked at first, the staff kindly helped me look around.",
+        answer: "Although",
+        options: ["Although", "Because", "So", "Unless"],
+        tip: "⚠️ although와 but을 함께 쓰지 않도록 주의! (Although I panicked, but... X)"
+      }
+    ],
+    parallelText: [
+      {
+        en: "Yesterday afternoon, I stopped by a cozy cafe because I needed a quiet place to read.",
+        ko: "어제 오후 조용히 책을 읽을 곳이 필요해서 아늑한 카페에 들렀다."
+      },
+      {
+        en: "I ordered an iced americano and reached into my bag only to realize my wallet wasn't there.",
+        ko: "아이스 아메리카노를 주문하고 가방에 손을 넣었다가 지갑이 없다는 걸 깨달았다."
+      },
+      {
+        en: "Although my heart beat fast for a second, I calmly checked my coat pockets one by one.",
+        ko: "잠시 심장이 쿵쾅거렸지만, 차분하게 코트 주머니를 하나씩 확인해 보았다."
+      },
+      {
+        en: "I retraced my steps to the table only to realize nothing had fallen on the floor.",
+        ko: "테이블까지 되짚어 가 보았지만 바닥에 떨어진 것은 아무것도 없다는 걸 알았다."
+      },
+      {
+        en: "It turns out that I had switched bags that morning and left my wallet safely at home.",
+        ko: "알고 보니 그날 아침 가방을 바꿔 메면서 지갑을 집에 안전하게 두고 나온 것이었다."
+      }
+    ],
+    writing: {
+      swap: [
+        "I hurried to the store only to realize I forgot my shopping list.",
+        "It turns out that the museum is free on Wednesdays.",
+        "Although I worried all day, it turns out that everything was fine."
+      ],
+      fill: [
+        "I arrived at the station only to realize",
+        "It turns out that",
+        "Although I felt surprised at first,"
+      ]
+    }
+  },
+  {
+    day: 20,
+    week: 3,
+    title: "결국 ~하게 되다 — I ended up ~ing",
+    subtitle: "계획과 달랐지만 결국 하게 된 일을 논리 연결어와 섞어 말하기",
+    cementWords: ["although", "so", "unless"],
+    cementDetails: [
+      { word: "although / so", role: "반전과 결과", tip: "계획과 다른 흐름을 말할 때 although(비록~지만)와 so(그래서)를 자연스럽게 배치하세요." },
+      { word: "unless", role: "예외 조건", tip: "'~하지 않으면' 조건을 붙여 긴박한 상황을 생생하게 표현합니다." }
+    ],
+    chunks: [
+      {
+        en: "I ended up ~ing",
+        ko: "나는 결국 ~하게 되었다",
+        example: "I missed the express train, so I ended up taking a slow local bus."
+      },
+      {
+        en: "that's why",
+        ko: "그래서 ~한 거야",
+        example: "The train left one minute early, and that's why I had to wait."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "기차를 놓쳐서 결국 역 앞 카페에서 한 시간을 보내게 되었다.",
+        sentence: "I missed my train, so ______ spending an hour at a station cafe.",
+        answer: "I ended up",
+        options: ["I ended up", "as long as", "unless", "even though"],
+        tip: "end up 뒤에는 반드시 동명사(-ing)! (ended up to spend X → ended up spending O)"
+      },
+      {
+        ko: "서둘러 뛰었지만 기차 문이 내 눈앞에서 닫혀 버렸다.",
+        sentence: "______ I ran as fast as I could, the train doors closed right in front of me.",
+        answer: "Although",
+        options: ["Because", "So", "Although", "Unless"],
+        tip: "⚠️ although와 but은 절대 한 문장에 함께 쓰지 마세요!"
+      },
+      {
+        ko: "다음 기차를 놓치지 않으려면 플랫폼에서 바로 기다려야 한다.",
+        sentence: "I might miss the next train too ______ I wait right on the platform.",
+        answer: "unless",
+        options: ["unless", "that's why", "although", "so"],
+        tip: "unless + 긍정 동사(wait) = '기다리지 않으면'!"
+      }
+    ],
+    parallelText: [
+      {
+        en: "Last Friday, I rushed to the train station because I had a dinner meeting downtown.",
+        ko: "지난 금요일, 시내에서 저녁 약속이 있어서 기차역으로 서둘러 갔다."
+      },
+      {
+        en: "Although I ran up the stairs, the train doors closed just three seconds before I arrived.",
+        ko: "계단을 뛰어 올라갔지만, 내가 도착하기 불과 3초 전에 기차 문이 닫혀 버렸다."
+      },
+      {
+        en: "The next train wouldn't come for forty minutes, so I ended up buying a warm pastry nearby.",
+        ko: "다음 기차는 40분 뒤에나 오기 때문에, 나는 결국 근처에서 따뜻한 빵을 하나 사게 되었다."
+      },
+      {
+        en: "I sat by the window and read my book, and that's why the wait didn't feel boring at all.",
+        ko: "창가에 앉아 책을 읽었고, 그래서 기다리는 시간이 전혀 지루하지 않았다."
+      },
+      {
+        en: "I ended up arriving twenty minutes late, yet my friend smiled as long as I made it safely.",
+        ko: "결국 20분 늦게 도착하게 되었지만, 친구는 내가 무사히 오기만 하면 된다며 미소 지어 주었다."
+      }
+    ],
+    writing: {
+      swap: [
+        "It started raining, so I ended up staying at a bookstore for two hours.",
+        "Although I planned to sleep early, I ended up watching another episode.",
+        "I lost track of time, and that's why I ended up taking a taxi."
+      ],
+      fill: [
+        "I planned to cook dinner, so I was surprised when I ended up",
+        "Although I didn't expect it, I ended up",
+        "That's why I ended up"
+      ]
+    }
+  },
+  {
+    day: 21,
+    week: 3,
+    title: "3주차 총복습 · 복문 점프 완성",
+    subtitle: "1~2주차 시간·전치사와 3주차 논리 청크를 한 번에 엮는 날",
+    cementWords: ["because", "even though", "unless", "as long as"],
+    cementDetails: [
+      { word: "because / even though", role: "원인과 반전 복습", tip: "even though/although 뒤에는 절대 but을 붙이지 않고 쉼표로 연결합니다!" },
+      { word: "unless / as long as", role: "조건의 양면 복습", tip: "부정 조건은 unless(~하지 않으면), 긍정 조건은 as long as(~하기만 하면)!" }
+    ],
+    chunks: [
+      {
+        en: "only to realize",
+        ko: "결국 ~라는 걸 깨닫고",
+        example: "I checked my calendar only to realize I had already finished Week 3."
+      },
+      {
+        en: "I ended up ~ing",
+        ko: "나는 결국 ~하게 되었다",
+        example: "Instead of giving up, I ended up enjoying my ten-minute English habit."
+      }
+    ],
+    quizzes: [
+      {
+        ko: "비록 문장이 예전보다 길어졌지만, 이제는 소리 내어 읽는 게 훨씬 편하다.",
+        sentence: "______ the sentences are longer than before, reading them out loud feels much easier now.",
+        answer: "Even though",
+        options: ["Even though", "Because", "Unless", "So"],
+        tip: "⚠️ even though / although와 but은 한 문장에 절대 동시 사용 금지!"
+      },
+      {
+        ko: "매일 완벽할 필요는 없어. 포기하지 않고 계속하기만 하면 돼.",
+        sentence: "You don't have to be perfect every day ______ you keep going without giving up.",
+        answer: "as long as",
+        options: ["unless", "as long as", "although", "only to realize"],
+        tip: "2주차 without ~ing와 3주차 as long as를 결합한 멋진 복문입니다!"
+      },
+      {
+        ko: "처음엔 어렵다고 생각했는데 알고 보니 기능어 몇 개가 문장을 다 이어 주고 있었다.",
+        sentence: "I thought English was hard at first, but ______ a few cement words connect everything.",
+        answer: "it turns out that",
+        options: ["only to realize", "unless", "it turns out that", "as long as"],
+        tip: "it turns out that = '알고 보니 ~였다'! 깨달음을 전할 때 자연스럽게 써 보세요."
+      }
+    ],
+    parallelText: [
+      {
+        en: "Before I started Week 3, I usually spoke only in very short, broken sentences.",
+        ko: "3주차를 시작하기 전에는 보통 아주 짧고 끊어지는 문장으로만 말했다."
+      },
+      {
+        en: "Even though I knew many words, I felt stuck because I didn't know how to connect my thoughts.",
+        ko: "비록 단어는 많이 알았지만, 생각을 어떻게 이어야 할지 몰라서 막막했다."
+      },
+      {
+        en: "Instead of memorizing harder words, I practiced linking ideas with although, unless, and as long as.",
+        ko: "더 어려운 단어를 외우는 대신에, although, unless, as long as로 생각을 잇는 연습을 했다."
+      },
+      {
+        en: "Today I opened my notebook only to realize I had already written over a hundred English sentences.",
+        ko: "오늘 노트를 펼쳤다가 내가 벌써 영어 문장을 100개 넘게 썼다는 걸 깨달았다."
+      },
+      {
+        en: "It turns out that I ended up loving English as long as I build one clear sentence at a time.",
+        ko: "알고 보니 한 번에 명확한 한 문장씩 조립하기만 하면 영어를 즐기게 된다는 걸 알게 되었다."
+      }
+    ],
+    writing: {
+      swap: [
+        "Even though I was busy this week, I ended up finishing all seven days.",
+        "I checked my old notes only to realize how much my English has grown.",
+        "As long as I keep practicing before bed, I won't forget these chunks."
+      ],
+      fill: [
+        "Even though it felt tricky at first,",
+        "I opened my notes only to realize",
+        "As long as I keep going, I will end up"
+      ]
+    }
   }
 ];
 
@@ -1315,13 +1874,13 @@ const curriculumRoadmap = [
   { day: 13, week: 2, title: "2주차 기능어 혼합 실전 훈련", cementPreview: "without · instead of · what · where · whether" },
   { day: 14, week: 2, title: "2주차 총복습 · 시간과 공간의 조립", cementPreview: "Week 1 + Week 2 Review" },
 
-  { day: 15, week: 3, title: "부드러운 요청과 제안", cementPreview: "would rather · might as well" },
-  { day: 16, week: 3, title: "추측과 확신의 강도 조절", cementPreview: "must have · might be · bound to" },
-  { day: 17, week: 3, title: "의견 제시와 전환", cementPreview: "on the other hand · after all" },
-  { day: 18, week: 3, title: "경험과 습관의 뉘앙스", cementPreview: "used to · tend to · happen to" },
-  { day: 19, week: 3, title: "상황 요약과 핵심 정리", cementPreview: "in short · overall · basically" },
-  { day: 20, week: 3, title: "감정과 태도의 연결", cementPreview: "fortunately · honestly · surprisingly" },
-  { day: 21, week: 3, title: "3주차 실전 복습 & 종합 조립", cementPreview: "Week 3 Review" },
+  { day: 15, week: 3, title: "이유와 결과의 방향 — because / that's why", cementPreview: "because · so · that's why" },
+  { day: 16, week: 3, title: "반전의 시멘트 — although / even though", cementPreview: "although · even though (but 금지!)" },
+  { day: 17, week: 3, title: "단호한 조건 — unless", cementPreview: "unless · unless you" },
+  { day: 18, week: 3, title: "조건부 허용 — as long as", cementPreview: "as long as · so" },
+  { day: 19, week: 3, title: "반전과 깨달음 — only to realize / it turns out that", cementPreview: "only to realize · it turns out that" },
+  { day: 20, week: 3, title: "결국 ~하게 되다 — I ended up ~ing", cementPreview: "I ended up ~ing · although · so" },
+  { day: 21, week: 3, title: "3주차 총복습 · 복문 점프 완성", cementPreview: "Week 1~3 Logic Review" },
 
   { day: 22, week: 4, title: "스토리텔링 시간 전환", cementPreview: "meanwhile · eventually · right after" },
   { day: 23, week: 4, title: "문제 해결과 대안 제시", cementPreview: "in that case · regardless of" },
